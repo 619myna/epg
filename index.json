@@ -1,316 +1,306 @@
 {
-  "updateTime": "2026-11-27T23:58:10.867Z",
+  "updateTime": "2026-11-28T22:26:08.062Z",
   "files": {
     "provinces": {
       "tj": {
         "name": "天津",
         "file": "tj.xml",
-        "localChannelCount": 7,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8032,
-        "totalChannelCount": 190,
-        "fileSize": "1.28MB"
+        "localChannelCount": 4,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10127,
+        "totalChannelCount": 184,
+        "fileSize": "1.64MB"
       },
       "gz": {
         "name": "贵州",
         "file": "gz.xml",
-        "localChannelCount": 6,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7966,
-        "totalChannelCount": 189,
-        "fileSize": "1.27MB"
+        "localChannelCount": 5,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10060,
+        "totalChannelCount": 185,
+        "fileSize": "1.63MB"
       },
       "gd": {
         "name": "广东",
         "file": "gd.xml",
-        "localChannelCount": 47,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8265,
-        "totalChannelCount": 230,
-        "fileSize": "1.32MB"
+        "localChannelCount": 39,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10352,
+        "totalChannelCount": 219,
+        "fileSize": "1.68MB"
       },
       "sd": {
         "name": "山东",
         "file": "sd.xml",
-        "localChannelCount": 10,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8327,
-        "totalChannelCount": 193,
-        "fileSize": "1.32MB"
+        "localChannelCount": 9,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10420,
+        "totalChannelCount": 189,
+        "fileSize": "1.69MB"
       },
       "yn": {
         "name": "云南",
         "file": "yn.xml",
         "localChannelCount": 2,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7963,
-        "totalChannelCount": 185,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10059,
+        "totalChannelCount": 182,
+        "fileSize": "1.63MB"
+      },
+      "hen": {
+        "name": "河南",
+        "file": "hen.xml",
+        "localChannelCount": 22,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10285,
+        "totalChannelCount": 202,
+        "fileSize": "1.67MB"
       },
       "js": {
         "name": "江苏",
         "file": "js.xml",
         "localChannelCount": 16,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8188,
-        "totalChannelCount": 199,
-        "fileSize": "1.30MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10283,
+        "totalChannelCount": 196,
+        "fileSize": "1.67MB"
       },
       "sh": {
         "name": "上海",
         "file": "sh.xml",
-        "localChannelCount": 51,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8712,
-        "totalChannelCount": 234,
-        "fileSize": "1.39MB"
-      },
-      "hen": {
-        "name": "河南",
-        "file": "hen.xml",
-        "localChannelCount": 23,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8202,
-        "totalChannelCount": 206,
-        "fileSize": "1.31MB"
+        "localChannelCount": 44,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10815,
+        "totalChannelCount": 224,
+        "fileSize": "1.75MB"
       },
       "zj": {
         "name": "浙江",
         "file": "zj.xml",
-        "localChannelCount": 22,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8213,
-        "totalChannelCount": 205,
-        "fileSize": "1.31MB"
+        "localChannelCount": 21,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10306,
+        "totalChannelCount": 201,
+        "fileSize": "1.67MB"
       },
       "snx": {
         "name": "陕西",
         "file": "snx.xml",
-        "localChannelCount": 13,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7973,
-        "totalChannelCount": 196,
-        "fileSize": "1.27MB"
+        "localChannelCount": 10,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10069,
+        "totalChannelCount": 190,
+        "fileSize": "1.63MB"
       },
       "xz": {
         "name": "西藏",
         "file": "xz.xml",
         "localChannelCount": 1,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8001,
-        "totalChannelCount": 184,
-        "fileSize": "1.28MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10100,
+        "totalChannelCount": 181,
+        "fileSize": "1.64MB"
       },
       "xj": {
         "name": "新疆",
         "file": "xj.xml",
         "localChannelCount": 3,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7991,
-        "totalChannelCount": 186,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10086,
+        "totalChannelCount": 183,
+        "fileSize": "1.64MB"
       },
       "hub": {
         "name": "湖北",
         "file": "hub.xml",
         "localChannelCount": 12,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8169,
-        "totalChannelCount": 195,
-        "fileSize": "1.30MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10267,
+        "totalChannelCount": 192,
+        "fileSize": "1.66MB"
       },
       "qh": {
         "name": "青海",
         "file": "qh.xml",
         "localChannelCount": 3,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7982,
-        "totalChannelCount": 186,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10077,
+        "totalChannelCount": 183,
+        "fileSize": "1.63MB"
       },
       "nmg": {
         "name": "内蒙古",
         "file": "nmg.xml",
-        "localChannelCount": 6,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7998,
-        "totalChannelCount": 189,
-        "fileSize": "1.28MB"
+        "localChannelCount": 4,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10094,
+        "totalChannelCount": 184,
+        "fileSize": "1.64MB"
       },
       "han": {
         "name": "海南",
         "file": "han.xml",
         "localChannelCount": 5,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7965,
-        "totalChannelCount": 188,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10061,
+        "totalChannelCount": 185,
+        "fileSize": "1.63MB"
       },
       "heb": {
         "name": "河北",
         "file": "heb.xml",
-        "localChannelCount": 8,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7985,
-        "totalChannelCount": 191,
-        "fileSize": "1.27MB"
+        "localChannelCount": 5,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10082,
+        "totalChannelCount": 185,
+        "fileSize": "1.64MB"
       },
       "hun": {
         "name": "湖南",
         "file": "hun.xml",
-        "localChannelCount": 7,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7960,
-        "totalChannelCount": 190,
-        "fileSize": "1.27MB"
+        "localChannelCount": 5,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10055,
+        "totalChannelCount": 185,
+        "fileSize": "1.63MB"
       },
       "sx": {
         "name": "山西",
         "file": "sx.xml",
-        "localChannelCount": 7,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7963,
-        "totalChannelCount": 190,
-        "fileSize": "1.27MB"
+        "localChannelCount": 4,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10059,
+        "totalChannelCount": 184,
+        "fileSize": "1.63MB"
       },
       "jx": {
         "name": "江西",
         "file": "jx.xml",
-        "localChannelCount": 11,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8005,
-        "totalChannelCount": 194,
-        "fileSize": "1.28MB"
+        "localChannelCount": 7,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10103,
+        "totalChannelCount": 187,
+        "fileSize": "1.64MB"
       },
       "jl": {
         "name": "吉林",
         "file": "jl.xml",
-        "localChannelCount": 21,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8027,
-        "totalChannelCount": 204,
-        "fileSize": "1.28MB"
+        "localChannelCount": 17,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10123,
+        "totalChannelCount": 197,
+        "fileSize": "1.64MB"
       },
       "ah": {
         "name": "安徽",
         "file": "ah.xml",
-        "localChannelCount": 12,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8006,
-        "totalChannelCount": 195,
-        "fileSize": "1.28MB"
+        "localChannelCount": 6,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10102,
+        "totalChannelCount": 186,
+        "fileSize": "1.64MB"
       },
       "gx": {
         "name": "广西",
         "file": "gx.xml",
-        "localChannelCount": 10,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8017,
-        "totalChannelCount": 193,
-        "fileSize": "1.28MB"
+        "localChannelCount": 9,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10107,
+        "totalChannelCount": 189,
+        "fileSize": "1.64MB"
       },
       "ln": {
         "name": "辽宁",
         "file": "ln.xml",
         "localChannelCount": 3,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8015,
-        "totalChannelCount": 186,
-        "fileSize": "1.28MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10111,
+        "totalChannelCount": 183,
+        "fileSize": "1.64MB"
       },
       "sc": {
         "name": "四川",
         "file": "sc.xml",
-        "localChannelCount": 9,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8075,
-        "totalChannelCount": 192,
-        "fileSize": "1.29MB"
+        "localChannelCount": 8,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10171,
+        "totalChannelCount": 188,
+        "fileSize": "1.65MB"
       },
       "fj": {
         "name": "福建",
         "file": "fj.xml",
         "localChannelCount": 12,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7971,
-        "totalChannelCount": 195,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10067,
+        "totalChannelCount": 192,
+        "fileSize": "1.63MB"
       },
       "bj": {
         "name": "北京",
         "file": "bj.xml",
-        "localChannelCount": 8,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 8130,
-        "totalChannelCount": 191,
-        "fileSize": "1.30MB"
+        "localChannelCount": 6,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10226,
+        "totalChannelCount": 186,
+        "fileSize": "1.66MB"
       },
       "cq": {
         "name": "重庆",
         "file": "cq.xml",
         "localChannelCount": 7,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7940,
-        "totalChannelCount": 190,
-        "fileSize": "1.27MB"
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10036,
+        "totalChannelCount": 187,
+        "fileSize": "1.63MB"
       },
       "gs": {
         "name": "甘肃",
         "file": "gs.xml",
-        "localChannelCount": 4,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7940,
-        "totalChannelCount": 187,
-        "fileSize": "1.27MB"
+        "localChannelCount": 1,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10036,
+        "totalChannelCount": 181,
+        "fileSize": "1.63MB"
       },
       "nx": {
         "name": "宁夏",
         "file": "nx.xml",
-        "localChannelCount": 4,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7940,
-        "totalChannelCount": 187,
-        "fileSize": "1.27MB"
-      },
-      "hlj": {
-        "name": "黑龙江",
-        "file": "hlj.xml",
-        "localChannelCount": 6,
-        "universalChannelCount": 147,
-        "otherChannelCount": 36,
-        "programmeCount": 7940,
-        "totalChannelCount": 189,
-        "fileSize": "1.27MB"
+        "localChannelCount": 1,
+        "universalChannelCount": 146,
+        "otherChannelCount": 34,
+        "programmeCount": 10036,
+        "totalChannelCount": 181,
+        "fileSize": "1.63MB"
       }
     },
     "universal": {
@@ -318,62 +308,62 @@
         "name": "卫视",
         "file": "ws.xml",
         "channelCount": 46,
-        "programmeCount": 1526,
+        "programmeCount": 1537,
         "fileSize": "0.24MB"
-      },
-      "ff": {
-        "name": "付费",
-        "file": "ff.xml",
-        "channelCount": 45,
-        "programmeCount": 1018,
-        "fileSize": "0.17MB"
       },
       "cctv": {
         "name": "央视",
         "file": "cctv.xml",
         "channelCount": 37,
-        "programmeCount": 3840,
-        "fileSize": "0.62MB"
+        "programmeCount": 6758,
+        "fileSize": "1.11MB"
+      },
+      "ff": {
+        "name": "付费",
+        "file": "ff.xml",
+        "channelCount": 45,
+        "programmeCount": 572,
+        "fileSize": "0.10MB"
       },
       "ty": {
         "name": "通用",
         "file": "ty.xml",
         "channelCount": 9,
-        "programmeCount": 364,
-        "fileSize": "0.06MB"
+        "programmeCount": 243,
+        "fileSize": "0.04MB"
       },
       "gat": {
         "name": "港澳台",
         "file": "gat.xml",
-        "channelCount": 10,
-        "programmeCount": 277,
-        "fileSize": "0.05MB"
+        "channelCount": 9,
+        "programmeCount": 218,
+        "fileSize": "0.04MB"
       },
       "other": {
         "name": "其他",
         "file": "other.xml",
-        "channelCount": 36,
-        "programmeCount": 915,
-        "fileSize": "0.14MB"
+        "channelCount": 34,
+        "programmeCount": 708,
+        "fileSize": "0.11MB"
       }
     },
     "complete": {
       "all": {
         "file": "all.xml",
-        "channelCount": 539,
-        "programmeCount": 23238,
-        "fileSize": "3.62MB"
+        "channelCount": 471,
+        "programmeCount": 25995,
+        "fileSize": "4.05MB"
       }
     }
   },
   "summary": {
-    "totalProvinces": 31,
+    "totalProvinces": 30,
     "totalUniversalCategories": 6,
-    "provinceChannelCount": 356,
-    "universalChannelCount": 183,
-    "otherChannelCount": 36,
-    "totalChannels": 539,
-    "totalProgrammes": 23238,
-    "generatedFiles": 39
+    "provinceChannelCount": 291,
+    "universalChannelCount": 180,
+    "otherChannelCount": 34,
+    "totalChannels": 471,
+    "totalProgrammes": 25995,
+    "generatedFiles": 38
   }
 }
