@@ -2,8 +2,8 @@
 <tv>
   <!-- 通用频道 (ty.xml) -->
   <!-- 共 9 个频道 -->
-  <!-- 共 538 个节目 -->
-  <!-- 生成时间：2026-12-21 03:53:23 -->
+  <!-- 共 550 个节目 -->
+  <!-- 生成时间：2026-12-22 06:54:29 -->
 
   <channel id="539799">
   <display-name lang="CN">咪咕综合体育</display-name>
@@ -13,9 +13,6 @@
   </channel>
   <channel id="539886">
   <display-name lang="CN">江苏优漫卡通</display-name>
-  </channel>
-  <channel id="544384">
-  <display-name lang="CN">纪实科教</display-name>
   </channel>
   <channel id="586173">
   <display-name lang="CN">BRTV卡酷少儿</display-name>
@@ -32,546 +29,161 @@
   <channel id="539827">
   <display-name lang="CN">浙江数码时代</display-name>
   </channel>
+  <channel id="544384">
+  <display-name lang="CN">纪实科教</display-name>
+  </channel>
 
   <!-- 节目列表 -->
-  <programme channel="539799" start="20261220000000 +0800" stop="20261220012000 +0800">
-  <title lang="zh">英超赛场-26/27赛季 英超 第16轮 曼城-赫尔城 直播</title>
+  <programme channel="539799" start="20261221000000 +0800" stop="20261221024500 +0800">
+  <title lang="zh">英超赛场-26/27赛季 英超 第16轮 阿森纳-曼联 直播</title>
   <desc />
   </programme>
-  <programme channel="539799" start="20261220012000 +0800" stop="20261220034500 +0800">
-  <title lang="zh">英超赛场-26/27赛季 英超 第16轮 利物浦-托特纳姆热刺 直播</title>
+  <programme channel="539799" start="20261221024500 +0800" stop="20261221040000 +0800">
+  <title lang="zh">欧陆足球版图-英超特辑</title>
   <desc />
   </programme>
-  <programme channel="539799" start="20261220034500 +0800" stop="20261221000000 +0800">
-  <title lang="zh">足球世界-26/27赛季 西甲 第17轮 巴塞罗那-皇家社会 直播</title>
+  <programme channel="539799" start="20261221040000 +0800" stop="20261221042000 +0800">
+  <title lang="zh">频道宣传</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220000000 +0800" stop="20261220010000 +0800">
+  <programme channel="539799" start="20261221042000 +0800" stop="20261221050500 +0800">
+  <title lang="zh">英超精华-26/27赛季英超第13轮</title>
+  <desc />
+  </programme>
+  <programme channel="539799" start="20261221050500 +0800" stop="20261221051000 +0800">
+  <title lang="zh">频道宣传</title>
+  <desc />
+  </programme>
+  <programme channel="539799" start="20261221051000 +0800" stop="20261222000000 +0800">
+  <title lang="zh">中超来噜-2026赛季中超 第3轮 重庆铜梁龙-成都蓉城</title>
+  <desc />
+  </programme>
+  <programme channel="539886" start="20261221000000 +0800" stop="20261221010000 +0800">
   <title lang="zh">故宫里的大怪兽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220010000 +0800" stop="20261220050000 +0800">
+  <programme channel="539886" start="20261221010000 +0800" stop="20261221050000 +0800">
   <title lang="zh">糖小兔</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220050000 +0800" stop="20261220060000 +0800">
+  <programme channel="539886" start="20261221050000 +0800" stop="20261221060000 +0800">
   <title lang="zh">精灵梦叶罗丽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220060000 +0800" stop="20261220070000 +0800">
+  <programme channel="539886" start="20261221060000 +0800" stop="20261221070000 +0800">
   <title lang="zh">故宫里的大怪兽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220070000 +0800" stop="20261220074000 +0800">
+  <programme channel="539886" start="20261221070000 +0800" stop="20261221074000 +0800">
   <title lang="zh">开心超人联盟之星之力</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220074000 +0800" stop="20261220080000 +0800">
+  <programme channel="539886" start="20261221074000 +0800" stop="20261221080000 +0800">
   <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220080000 +0800" stop="20261220083000 +0800">
+  <programme channel="539886" start="20261221080000 +0800" stop="20261221083000 +0800">
   <title lang="zh">小凉帽之白豚湾奇遇</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220083000 +0800" stop="20261220090000 +0800">
+  <programme channel="539886" start="20261221083000 +0800" stop="20261221090000 +0800">
   <title lang="zh">海底小纵队</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220090000 +0800" stop="20261220100000 +0800">
+  <programme channel="539886" start="20261221090000 +0800" stop="20261221100000 +0800">
   <title lang="zh">精灵梦叶罗丽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220100000 +0800" stop="20261220110000 +0800">
+  <programme channel="539886" start="20261221100000 +0800" stop="20261221110000 +0800">
   <title lang="zh">故宫里的大怪兽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220110000 +0800" stop="20261220114000 +0800">
+  <programme channel="539886" start="20261221110000 +0800" stop="20261221114000 +0800">
   <title lang="zh">开心超人联盟之星之力</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220114000 +0800" stop="20261220120000 +0800">
+  <programme channel="539886" start="20261221114000 +0800" stop="20261221120000 +0800">
   <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220120000 +0800" stop="20261220123000 +0800">
+  <programme channel="539886" start="20261221120000 +0800" stop="20261221123000 +0800">
   <title lang="zh">大脚丫恐龙家族</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220123000 +0800" stop="20261220125500 +0800">
+  <programme channel="539886" start="20261221123000 +0800" stop="20261221125500 +0800">
   <title lang="zh">来玩吧</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220125500 +0800" stop="20261220135500 +0800">
+  <programme channel="539886" start="20261221125500 +0800" stop="20261221135500 +0800">
   <title lang="zh">精灵梦叶罗丽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220135500 +0800" stop="20261220140000 +0800">
+  <programme channel="539886" start="20261221135500 +0800" stop="20261221140000 +0800">
   <title lang="zh">新大头儿子和小头爸爸英雄梦</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220140000 +0800" stop="20261220150000 +0800">
+  <programme channel="539886" start="20261221140000 +0800" stop="20261221150000 +0800">
   <title lang="zh">故宫里的大怪兽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220150000 +0800" stop="20261220154000 +0800">
+  <programme channel="539886" start="20261221150000 +0800" stop="20261221154000 +0800">
   <title lang="zh">开心超人联盟之星之力</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220154000 +0800" stop="20261220160000 +0800">
+  <programme channel="539886" start="20261221154000 +0800" stop="20261221160000 +0800">
   <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220160000 +0800" stop="20261220170000 +0800">
+  <programme channel="539886" start="20261221160000 +0800" stop="20261221170000 +0800">
   <title lang="zh">精灵梦叶罗丽</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220170000 +0800" stop="20261220180000 +0800">
+  <programme channel="539886" start="20261221170000 +0800" stop="20261221180000 +0800">
   <title lang="zh">超级飞侠</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220180000 +0800" stop="20261220182500 +0800">
+  <programme channel="539886" start="20261221180000 +0800" stop="20261221182500 +0800">
   <title lang="zh">来玩吧</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220182500 +0800" stop="20261220190000 +0800">
+  <programme channel="539886" start="20261221182500 +0800" stop="20261221190000 +0800">
   <title lang="zh">动画梦工厂</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220190000 +0800" stop="20261220190500 +0800">
+  <programme channel="539886" start="20261221190000 +0800" stop="20261221190500 +0800">
   <title lang="zh">来玩吧</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220190500 +0800" stop="20261220193500 +0800">
+  <programme channel="539886" start="20261221190500 +0800" stop="20261221193500 +0800">
   <title lang="zh">小凉帽之白豚湾奇遇</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220193500 +0800" stop="20261220200500 +0800">
+  <programme channel="539886" start="20261221193500 +0800" stop="20261221200500 +0800">
   <title lang="zh">海底小纵队</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220200500 +0800" stop="20261220210000 +0800">
+  <programme channel="539886" start="20261221200500 +0800" stop="20261221210000 +0800">
   <title lang="zh">喜羊羊与灰太狼之羊村守护者</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220210000 +0800" stop="20261220214000 +0800">
+  <programme channel="539886" start="20261221210000 +0800" stop="20261221214000 +0800">
   <title lang="zh">开心超人联盟之星之力</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220214000 +0800" stop="20261220220000 +0800">
+  <programme channel="539886" start="20261221214000 +0800" stop="20261221220000 +0800">
   <title lang="zh">棉花糖和云朵妈妈暖心回响</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220220000 +0800" stop="20261220230000 +0800">
+  <programme channel="539886" start="20261221220000 +0800" stop="20261221230000 +0800">
   <title lang="zh">超级飞侠</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220230000 +0800" stop="20261220233000 +0800">
+  <programme channel="539886" start="20261221230000 +0800" stop="20261221233000 +0800">
   <title lang="zh">小凉帽之白豚湾奇遇</title>
   <desc />
   </programme>
-  <programme channel="539886" start="20261220233000 +0800" stop="20261221000000 +0800">
+  <programme channel="539886" start="20261221233000 +0800" stop="20261222000000 +0800">
   <title lang="zh">海底小纵队</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220000000 +0800" stop="20261220001000 +0800">
-  <title lang="zh">熊出没之神奇宝物(41)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220001000 +0800" stop="20261220002100 +0800">
-  <title lang="zh">熊出没之神奇宝物(42)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220002100 +0800" stop="20261220003100 +0800">
-  <title lang="zh">熊出没之神奇宝物(43)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220003100 +0800" stop="20261220004200 +0800">
-  <title lang="zh">熊出没之神奇宝物(44)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220004200 +0800" stop="20261220005200 +0800">
-  <title lang="zh">熊出没之神奇宝物(45)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220005200 +0800" stop="20261220010300 +0800">
-  <title lang="zh">熊出没之神奇宝物(46)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220010300 +0800" stop="20261220011300 +0800">
-  <title lang="zh">熊出没之神奇宝物(47)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220011300 +0800" stop="20261220012400 +0800">
-  <title lang="zh">熊出没之神奇宝物(48)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220012400 +0800" stop="20261220013400 +0800">
-  <title lang="zh">熊出没之神奇宝物(49)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220013400 +0800" stop="20261220014500 +0800">
-  <title lang="zh">熊出没之神奇宝物(50)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220014500 +0800" stop="20261220015500 +0800">
-  <title lang="zh">熊出没之神奇宝物(51)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220015500 +0800" stop="20261220020600 +0800">
-  <title lang="zh">熊出没之神奇宝物(52)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220020600 +0800" stop="20261220021600 +0800">
-  <title lang="zh">熊出没之神奇宝物(1)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220021600 +0800" stop="20261220022700 +0800">
-  <title lang="zh">熊出没之神奇宝物(2)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220022700 +0800" stop="20261220023700 +0800">
-  <title lang="zh">熊出没之神奇宝物(3)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220023700 +0800" stop="20261220024800 +0800">
-  <title lang="zh">熊出没之神奇宝物(4)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220024800 +0800" stop="20261220025800 +0800">
-  <title lang="zh">熊出没之神奇宝物(5)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220025800 +0800" stop="20261220030900 +0800">
-  <title lang="zh">熊出没之神奇宝物(6)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220030900 +0800" stop="20261220031900 +0800">
-  <title lang="zh">熊出没之神奇宝物(7)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220031900 +0800" stop="20261220033000 +0800">
-  <title lang="zh">熊出没之神奇宝物(8)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220033000 +0800" stop="20261220034000 +0800">
-  <title lang="zh">熊出没之神奇宝物(9)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220034000 +0800" stop="20261220035100 +0800">
-  <title lang="zh">熊出没之神奇宝物(10)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220035100 +0800" stop="20261220040100 +0800">
-  <title lang="zh">熊出没之神奇宝物(11)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220040100 +0800" stop="20261220041200 +0800">
-  <title lang="zh">熊出没之神奇宝物(12)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220041200 +0800" stop="20261220042200 +0800">
-  <title lang="zh">熊出没之神奇宝物(13)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220042200 +0800" stop="20261220043300 +0800">
-  <title lang="zh">熊出没之神奇宝物(14)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220043300 +0800" stop="20261220044300 +0800">
-  <title lang="zh">熊出没之神奇宝物(15)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220044300 +0800" stop="20261220045400 +0800">
-  <title lang="zh">熊出没之神奇宝物(16)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220045400 +0800" stop="20261220050400 +0800">
-  <title lang="zh">熊出没之神奇宝物(17)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220050400 +0800" stop="20261220051500 +0800">
-  <title lang="zh">熊出没之神奇宝物(18)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220051500 +0800" stop="20261220052500 +0800">
-  <title lang="zh">熊出没之神奇宝物(19)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220052500 +0800" stop="20261220053600 +0800">
-  <title lang="zh">熊出没之神奇宝物(20)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220053600 +0800" stop="20261220054600 +0800">
-  <title lang="zh">熊出没之神奇宝物(21)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220054600 +0800" stop="20261220055700 +0800">
-  <title lang="zh">熊出没之神奇宝物(22)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220055700 +0800" stop="20261220060700 +0800">
-  <title lang="zh">熊出没之神奇宝物(23)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220060700 +0800" stop="20261220061800 +0800">
-  <title lang="zh">熊出没之神奇宝物(24)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220061800 +0800" stop="20261220062800 +0800">
-  <title lang="zh">熊出没之神奇宝物(25)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220062800 +0800" stop="20261220063900 +0800">
-  <title lang="zh">熊出没之神奇宝物(26)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220063900 +0800" stop="20261220064900 +0800">
-  <title lang="zh">熊出没之神奇宝物(27)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220064900 +0800" stop="20261220070000 +0800">
-  <title lang="zh">熊出没之神奇宝物(28)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220070000 +0800" stop="20261220070300 +0800">
-  <title lang="zh">麦咭儿歌</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220070300 +0800" stop="20261220071400 +0800">
-  <title lang="zh">闪亮闪亮太伶美(3)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220071400 +0800" stop="20261220072500 +0800">
-  <title lang="zh">闪亮闪亮太伶美(4)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220072500 +0800" stop="20261220073700 +0800">
-  <title lang="zh">闪亮闪亮太伶美(5)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220073700 +0800" stop="20261220074800 +0800">
-  <title lang="zh">闪亮闪亮太伶美(6)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220074800 +0800" stop="20261220080000 +0800">
-  <title lang="zh">闪亮闪亮太伶美(7)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220080000 +0800" stop="20261220081200 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(17)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220081200 +0800" stop="20261220082400 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(18)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220082400 +0800" stop="20261220083600 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(19)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220083600 +0800" stop="20261220084800 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(20)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220084800 +0800" stop="20261220090000 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(21)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220090000 +0800" stop="20261220091200 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(22)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220091200 +0800" stop="20261220092400 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(23)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220092400 +0800" stop="20261220093600 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(24)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220093600 +0800" stop="20261220094800 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(25)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220094800 +0800" stop="20261220100000 +0800">
-  <title lang="zh">猪猪侠之竞速小英雄9(26)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220100000 +0800" stop="20261220101000 +0800">
-  <title lang="zh">熊出没之神奇宝物2(12)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220101000 +0800" stop="20261220102100 +0800">
-  <title lang="zh">熊出没之神奇宝物2(13)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220102100 +0800" stop="20261220103200 +0800">
-  <title lang="zh">熊出没之神奇宝物2(14)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220103200 +0800" stop="20261220104300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(15)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220104300 +0800" stop="20261220105400 +0800">
-  <title lang="zh">熊出没之神奇宝物2(16)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220105400 +0800" stop="20261220110500 +0800">
-  <title lang="zh">熊出没之神奇宝物2(17)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220110500 +0800" stop="20261220111600 +0800">
-  <title lang="zh">熊出没之神奇宝物2(18)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220111600 +0800" stop="20261220112700 +0800">
-  <title lang="zh">熊出没之神奇宝物2(19)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220112700 +0800" stop="20261220113800 +0800">
-  <title lang="zh">熊出没之神奇宝物2(20)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220113800 +0800" stop="20261220114900 +0800">
-  <title lang="zh">熊出没之神奇宝物2(21)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220114900 +0800" stop="20261220120000 +0800">
-  <title lang="zh">熊出没之神奇宝物2(22)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220120000 +0800" stop="20261220121300 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(15)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220121300 +0800" stop="20261220122700 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(16)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220122700 +0800" stop="20261220124100 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(3)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220124100 +0800" stop="20261220125500 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(4)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220125500 +0800" stop="20261220130800 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(5)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220130800 +0800" stop="20261220132200 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(6)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220132200 +0800" stop="20261220133600 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(7)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220133600 +0800" stop="20261220135000 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(8)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220135000 +0800" stop="20261220135500 +0800">
-  <title lang="zh">萌友请就位(13)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220135500 +0800" stop="20261220140000 +0800">
-  <title lang="zh">萌友请就位(14)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220140000 +0800" stop="20261220154000 +0800">
-  <title lang="zh">喜羊羊与灰太狼之异国破晓</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220154000 +0800" stop="20261220154500 +0800">
-  <title lang="zh">小猪佩奇8(17)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220154500 +0800" stop="20261220155000 +0800">
-  <title lang="zh">小猪佩奇8(18)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220155000 +0800" stop="20261220155500 +0800">
-  <title lang="zh">小猪佩奇8(19)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220155500 +0800" stop="20261220160000 +0800">
-  <title lang="zh">小猪佩奇8(20)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220160000 +0800" stop="20261220160500 +0800">
-  <title lang="zh">小猪佩奇8(21)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220160500 +0800" stop="20261220161000 +0800">
-  <title lang="zh">小猪佩奇8(22)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220161000 +0800" stop="20261220161500 +0800">
-  <title lang="zh">小猪佩奇8(23)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220161500 +0800" stop="20261220162000 +0800">
-  <title lang="zh">小猪佩奇8(24)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220162000 +0800" stop="20261220162500 +0800">
-  <title lang="zh">小猪佩奇8(25)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220162500 +0800" stop="20261220163000 +0800">
-  <title lang="zh">小猪佩奇8(26)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220163000 +0800" stop="20261220163500 +0800">
-  <title lang="zh">小猪佩奇8(27)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220163500 +0800" stop="20261220164000 +0800">
-  <title lang="zh">小猪佩奇8(28)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220164000 +0800" stop="20261220164500 +0800">
-  <title lang="zh">小猪佩奇8(29)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220164500 +0800" stop="20261220165000 +0800">
-  <title lang="zh">小猪佩奇8(30)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220165000 +0800" stop="20261220165500 +0800">
-  <title lang="zh">小猪佩奇8(31)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220165500 +0800" stop="20261220170000 +0800">
-  <title lang="zh">小猪佩奇8(32)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220170000 +0800" stop="20261220170300 +0800">
-  <title lang="zh">麦咭儿歌</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220170300 +0800" stop="20261220171700 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(15)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220171700 +0800" stop="20261220173200 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(16)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220173200 +0800" stop="20261220174300 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(17)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220174300 +0800" stop="20261220175500 +0800">
-  <title lang="zh">奇妙萌可之奇迹公主(18)</title>
-  <desc />
-  </programme>
-  <programme channel="589991" start="20261220175500 +0800" stop="20261221000000 +0800">
-  <title lang="zh">超级飞侠21(5)</title>
   <desc />
   </programme>
   <programme channel="589991" start="20261221000000 +0800" stop="20261221001200 +0800">
@@ -1090,76 +702,520 @@
   <title lang="zh">熊出没之小小世界Ⅱ(36)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220000900 +0800" stop="20261220003900 +0800">
-  <title lang="zh">电视先锋榜</title>
+  <programme channel="589991" start="20261222000000 +0800" stop="20261222001200 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(1)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220003900 +0800" stop="20261220010900 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222001200 +0800" stop="20261222002400 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(2)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220010900 +0800" stop="20261220020000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222002400 +0800" stop="20261222003700 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(3)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220020000 +0800" stop="20261220030000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222003700 +0800" stop="20261222004900 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(4)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220030000 +0800" stop="20261220040000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222004900 +0800" stop="20261222010100 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(5)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220040000 +0800" stop="20261220060000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222010100 +0800" stop="20261222011400 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(6)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220060000 +0800" stop="20261220070000 +0800">
-  <title lang="zh">电视剧</title>
+  <programme channel="589991" start="20261222011400 +0800" stop="20261222012600 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(7)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220070000 +0800" stop="20261220071600 +0800">
-  <title lang="zh">KAKU幼儿园</title>
+  <programme channel="589991" start="20261222012600 +0800" stop="20261222013800 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(8)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220071600 +0800" stop="20261220081600 +0800">
-  <title lang="zh">电视剧</title>
+  <programme channel="589991" start="20261222013800 +0800" stop="20261222015100 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(9)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220081600 +0800" stop="20261220083700 +0800">
-  <title lang="zh">猪猪侠之南海日记</title>
+  <programme channel="589991" start="20261222015100 +0800" stop="20261222020300 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(10)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220083700 +0800" stop="20261220085800 +0800">
-  <title lang="zh">猪猪侠之南海日记</title>
+  <programme channel="589991" start="20261222020300 +0800" stop="20261222021500 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(11)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220085800 +0800" stop="20261220100000 +0800">
-  <title lang="zh">卡酷幼儿园</title>
+  <programme channel="589991" start="20261222021500 +0800" stop="20261222022800 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(12)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220100000 +0800" stop="20261220110000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222022800 +0800" stop="20261222024000 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(13)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220110000 +0800" stop="20261220120000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222024000 +0800" stop="20261222025200 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(14)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220120000 +0800" stop="20261220130000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222025200 +0800" stop="20261222030500 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(15)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220130000 +0800" stop="20261220140000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222030500 +0800" stop="20261222031700 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(16)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220140000 +0800" stop="20261220200000 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222031700 +0800" stop="20261222032900 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(17)</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261220200000 +0800" stop="20261221000900 +0800">
-  <title lang="zh">动画片</title>
+  <programme channel="589991" start="20261222032900 +0800" stop="20261222034200 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(18)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222034200 +0800" stop="20261222035400 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222035400 +0800" stop="20261222040000 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222040000 +0800" stop="20261222040700 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222040700 +0800" stop="20261222041900 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(21)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222041900 +0800" stop="20261222043100 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(22)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222043100 +0800" stop="20261222044400 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(23)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222044400 +0800" stop="20261222045600 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(24)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222045600 +0800" stop="20261222050800 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(25)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222050800 +0800" stop="20261222052100 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(26)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222052100 +0800" stop="20261222053300 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(1)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222053300 +0800" stop="20261222054500 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(2)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222054500 +0800" stop="20261222055800 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(3)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222055800 +0800" stop="20261222061000 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(4)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222061000 +0800" stop="20261222062200 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(5)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222062200 +0800" stop="20261222063500 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(6)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222063500 +0800" stop="20261222064700 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(7)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222064700 +0800" stop="20261222070300 +0800">
+  <title lang="zh">奇妙萌可之闪耀流星(8)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222070300 +0800" stop="20261222071200 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅰ(7)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222071200 +0800" stop="20261222072200 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅰ(8)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222072200 +0800" stop="20261222073100 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅰ(9)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222073100 +0800" stop="20261222074100 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅰ(10)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222074100 +0800" stop="20261222075000 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅱ(1)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222075000 +0800" stop="20261222080000 +0800">
+  <title lang="zh">宝宝巴士之奇妙救援队Ⅱ(2)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222080000 +0800" stop="20261222081000 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(7)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222081000 +0800" stop="20261222082100 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(8)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222082100 +0800" stop="20261222083200 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(9)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222083200 +0800" stop="20261222084300 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(10)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222084300 +0800" stop="20261222085400 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(11)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222085400 +0800" stop="20261222090500 +0800">
+  <title lang="zh">熊熊帮帮团Ⅴ(12)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222090500 +0800" stop="20261222091500 +0800">
+  <title lang="zh">熊出没之小小世界(17)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222091500 +0800" stop="20261222092600 +0800">
+  <title lang="zh">熊出没之小小世界(18)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222092600 +0800" stop="20261222093700 +0800">
+  <title lang="zh">熊出没之小小世界(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222093700 +0800" stop="20261222094800 +0800">
+  <title lang="zh">熊出没之小小世界(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222094800 +0800" stop="20261222095900 +0800">
+  <title lang="zh">熊出没之小小世界(21)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222095900 +0800" stop="20261222101000 +0800">
+  <title lang="zh">熊出没之小小世界(22)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222101000 +0800" stop="20261222102100 +0800">
+  <title lang="zh">熊出没之小小世界(23)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222102100 +0800" stop="20261222103200 +0800">
+  <title lang="zh">熊出没之小小世界(24)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222103200 +0800" stop="20261222104300 +0800">
+  <title lang="zh">熊出没之小小世界(25)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222104300 +0800" stop="20261222105400 +0800">
+  <title lang="zh">熊出没之小小世界(26)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222105400 +0800" stop="20261222110500 +0800">
+  <title lang="zh">熊出没之小小世界(27)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222110500 +0800" stop="20261222111600 +0800">
+  <title lang="zh">熊出没之小小世界(28)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222111600 +0800" stop="20261222112700 +0800">
+  <title lang="zh">熊出没之小小世界(29)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222112700 +0800" stop="20261222113800 +0800">
+  <title lang="zh">熊出没之小小世界(30)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222113800 +0800" stop="20261222114900 +0800">
+  <title lang="zh">熊出没之小小世界(31)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222114900 +0800" stop="20261222120000 +0800">
+  <title lang="zh">熊出没之小小世界(32)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222120000 +0800" stop="20261222121300 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222121300 +0800" stop="20261222122600 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222122600 +0800" stop="20261222123900 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(13)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222123900 +0800" stop="20261222125200 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(14)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222125200 +0800" stop="20261222130500 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(15)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222130500 +0800" stop="20261222131600 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅱ(5)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222131600 +0800" stop="20261222132700 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅱ(6)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222132700 +0800" stop="20261222133800 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅱ(7)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222133800 +0800" stop="20261222135000 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅱ(8)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222135000 +0800" stop="20261222135500 +0800">
+  <title lang="zh">萌友请就位(17)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222135500 +0800" stop="20261222140000 +0800">
+  <title lang="zh">萌友请就位(18)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222140000 +0800" stop="20261222141000 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(17)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222141000 +0800" stop="20261222142100 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(18)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222142100 +0800" stop="20261222143100 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222143100 +0800" stop="20261222144200 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222144200 +0800" stop="20261222145200 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(21)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222145200 +0800" stop="20261222150300 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(22)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222150300 +0800" stop="20261222151400 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(23)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222151400 +0800" stop="20261222152400 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(24)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222152400 +0800" stop="20261222153500 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(25)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222153500 +0800" stop="20261222154500 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(26)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222154500 +0800" stop="20261222155600 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(27)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222155600 +0800" stop="20261222160700 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(28)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222160700 +0800" stop="20261222161700 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(29)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222161700 +0800" stop="20261222162800 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(30)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222162800 +0800" stop="20261222163800 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(31)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222163800 +0800" stop="20261222164900 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(32)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222164900 +0800" stop="20261222170000 +0800">
+  <title lang="zh">熊出没之神奇宝物Ⅰ(33)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222170000 +0800" stop="20261222170800 +0800">
+  <title lang="zh">麦咭儿歌、麦咭播报堂</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222170800 +0800" stop="20261222172300 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222172300 +0800" stop="20261222173600 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(21)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222173600 +0800" stop="20261222175000 +0800">
+  <title lang="zh">奇妙萌可之奇迹公主(22)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222175000 +0800" stop="20261222180000 +0800">
+  <title lang="zh">超级飞侠ⅩⅩⅠ(8)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222180000 +0800" stop="20261222181000 +0800">
+  <title lang="zh">熊出没之神奇宝物(18)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222181000 +0800" stop="20261222182100 +0800">
+  <title lang="zh">熊出没之神奇宝物(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222182100 +0800" stop="20261222183200 +0800">
+  <title lang="zh">熊出没之神奇宝物(20)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222183200 +0800" stop="20261222184300 +0800">
+  <title lang="zh">熊出没之神奇宝物(21)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222184300 +0800" stop="20261222185400 +0800">
+  <title lang="zh">熊出没之神奇宝物(22)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222185400 +0800" stop="20261222190400 +0800">
+  <title lang="zh">熊出没之神奇宝物(23)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222190400 +0800" stop="20261222191500 +0800">
+  <title lang="zh">熊出没之神奇宝物(24)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222191500 +0800" stop="20261222192600 +0800">
+  <title lang="zh">熊出没之神奇宝物(25)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222192600 +0800" stop="20261222193700 +0800">
+  <title lang="zh">熊出没之神奇宝物(26)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222193700 +0800" stop="20261222194800 +0800">
+  <title lang="zh">熊出没之神奇宝物(27)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222194800 +0800" stop="20261222200000 +0800">
+  <title lang="zh">咖宝车神之星卫战队(19)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222200000 +0800" stop="20261222201200 +0800">
+  <title lang="zh">酷卡指环车神(12)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222201200 +0800" stop="20261222202200 +0800">
+  <title lang="zh">熊出没之神奇宝物(28)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222202200 +0800" stop="20261222203200 +0800">
+  <title lang="zh">熊出没之神奇宝物(29)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222203200 +0800" stop="20261222204300 +0800">
+  <title lang="zh">熊出没之神奇宝物(30)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222204300 +0800" stop="20261222205300 +0800">
+  <title lang="zh">熊出没之神奇宝物(31)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222205300 +0800" stop="20261222210400 +0800">
+  <title lang="zh">熊出没之神奇宝物(32)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222210400 +0800" stop="20261222211400 +0800">
+  <title lang="zh">熊出没之神奇宝物(33)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222211400 +0800" stop="20261222212500 +0800">
+  <title lang="zh">熊出没之神奇宝物(34)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222212500 +0800" stop="20261222213800 +0800">
+  <title lang="zh">虹猫蓝兔七侠传(46)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222213800 +0800" stop="20261222215100 +0800">
+  <title lang="zh">虹猫蓝兔七侠传(47)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222215100 +0800" stop="20261222220500 +0800">
+  <title lang="zh">虹猫蓝兔七侠传(48)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222220500 +0800" stop="20261222221500 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(37)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222221500 +0800" stop="20261222222500 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(38)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222222500 +0800" stop="20261222223600 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(39)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222223600 +0800" stop="20261222224600 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(40)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222224600 +0800" stop="20261222225700 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(41)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222225700 +0800" stop="20261222230700 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(42)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222230700 +0800" stop="20261222231800 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(43)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222231800 +0800" stop="20261222232800 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(44)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222232800 +0800" stop="20261222233900 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(45)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222233900 +0800" stop="20261222234900 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(46)</title>
+  <desc />
+  </programme>
+  <programme channel="589991" start="20261222234900 +0800" stop="20261223000000 +0800">
+  <title lang="zh">熊出没之小小世界Ⅱ(47)</title>
   <desc />
   </programme>
   <programme channel="586173" start="20261221000900 +0800" stop="20261221003900 +0800">
@@ -1590,600 +1646,592 @@
   <title lang="zh">动画片</title>
   <desc />
   </programme>
-  <programme channel="586173" start="20261226200000 +0800" stop="20261227000000 +0800">
+  <programme channel="586173" start="20261226200000 +0800" stop="20261227000900 +0800">
   <title lang="zh">动画片</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220001000 +0800" stop="20261220011200 +0800">
+  <programme channel="586173" start="20261227000900 +0800" stop="20261227003900 +0800">
+  <title lang="zh">电视先锋榜</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227003900 +0800" stop="20261227010900 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227010900 +0800" stop="20261227020000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227020000 +0800" stop="20261227030000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227030000 +0800" stop="20261227040000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227040000 +0800" stop="20261227060000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227060000 +0800" stop="20261227070000 +0800">
+  <title lang="zh">电视剧</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227070000 +0800" stop="20261227071600 +0800">
+  <title lang="zh">KAKU幼儿园</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227071600 +0800" stop="20261227081600 +0800">
+  <title lang="zh">电视剧</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227081600 +0800" stop="20261227083700 +0800">
+  <title lang="zh">猪猪侠之南海日记</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227083700 +0800" stop="20261227085800 +0800">
+  <title lang="zh">猪猪侠之南海日记</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227085800 +0800" stop="20261227100000 +0800">
+  <title lang="zh">卡酷幼儿园</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227100000 +0800" stop="20261227110000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227110000 +0800" stop="20261227120000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227120000 +0800" stop="20261227130000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227130000 +0800" stop="20261227140000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227140000 +0800" stop="20261227200000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586173" start="20261227200000 +0800" stop="20261228000000 +0800">
+  <title lang="zh">动画片</title>
+  <desc />
+  </programme>
+  <programme channel="586588" start="20261221001000 +0800" stop="20261221011200 +0800">
   <title lang="zh">纪实公开课</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220011200 +0800" stop="20261220054500 +0800">
+  <programme channel="586588" start="20261221011200 +0800" stop="20261221054500 +0800">
   <title lang="zh">玩转地球</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220054500 +0800" stop="20261220060300 +0800">
+  <programme channel="586588" start="20261221054500 +0800" stop="20261221060200 +0800">
   <title lang="zh">播前乐</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220060300 +0800" stop="20261220063600 +0800">
-  <title lang="zh">昨天的故事</title>
+  <programme channel="586588" start="20261221060200 +0800" stop="20261221063400 +0800">
+  <title lang="zh">全景</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220063600 +0800" stop="20261220072900 +0800">
-  <title lang="zh">剧苑</title>
+  <programme channel="586588" start="20261221063400 +0800" stop="20261221070600 +0800">
+  <title lang="zh">口述</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220072900 +0800" stop="20261220082200 +0800">
-  <title lang="zh">纪实360</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220082200 +0800" stop="20261220092500 +0800">
-  <title lang="zh">全纪实</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220092500 +0800" stop="20261220095600 +0800">
+  <programme channel="586588" start="20261221070600 +0800" stop="20261221073800 +0800">
   <title lang="zh">系列昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220095600 +0800" stop="20261220104700 +0800">
-  <title lang="zh">剧苑</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220104700 +0800" stop="20261220114800 +0800">
+  <programme channel="586588" start="20261221073800 +0800" stop="20261221084000 +0800">
   <title lang="zh">全纪实</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220114800 +0800" stop="20261220121900 +0800">
+  <programme channel="586588" start="20261221084000 +0800" stop="20261221091200 +0800">
+  <title lang="zh">全景</title>
+  <desc />
+  </programme>
+  <programme channel="586588" start="20261221091200 +0800" stop="20261221094400 +0800">
+  <title lang="zh">系列口述</title>
+  <desc />
+  </programme>
+  <programme channel="586588" start="20261221094400 +0800" stop="20261221104600 +0800">
+  <title lang="zh">系列国产优秀纪录片</title>
+  <desc />
+  </programme>
+  <programme channel="586588" start="20261221104600 +0800" stop="20261221114800 +0800">
+  <title lang="zh">全纪实</title>
+  <desc />
+  </programme>
+  <programme channel="586588" start="20261221114800 +0800" stop="20261221122000 +0800">
   <title lang="zh">昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220121900 +0800" stop="20261220131000 +0800">
+  <programme channel="586588" start="20261221122000 +0800" stop="20261221131400 +0800">
   <title lang="zh">玩转地球</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220131000 +0800" stop="20261220140000 +0800">
-  <title lang="zh">剧苑</title>
+  <programme channel="586588" start="20261221131400 +0800" stop="20261221134800 +0800">
+  <title lang="zh">全景</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220140000 +0800" stop="20261220150000 +0800">
-  <title lang="zh">全纪实</title>
+  <programme channel="586588" start="20261221134800 +0800" stop="20261221142100 +0800">
+  <title lang="zh">口述</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220150000 +0800" stop="20261220160000 +0800">
-  <title lang="zh">全纪实</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220160000 +0800" stop="20261220170000 +0800">
-  <title lang="zh">全纪实</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220170000 +0800" stop="20261220173000 +0800">
-  <title lang="zh">系列昨天的故事</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220173000 +0800" stop="20261220183200 +0800">
-  <title lang="zh">纪实公开课</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220183200 +0800" stop="20261220192400 +0800">
-  <title lang="zh">剧苑</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220192400 +0800" stop="20261220195400 +0800">
-  <title lang="zh">昨天的故事</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220195400 +0800" stop="20261220205500 +0800">
-  <title lang="zh">全纪实</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220205500 +0800" stop="20261220214700 +0800">
-  <title lang="zh">影事</title>
-  <desc />
-  </programme>
-  <programme channel="586588" start="20261220214700 +0800" stop="20261220223800 +0800">
+  <programme channel="586588" start="20261221142100 +0800" stop="20261221151300 +0800">
   <title lang="zh">纪实360</title>
   <desc />
   </programme>
-  <programme channel="586588" start="20261220223800 +0800" stop="20261221000000 +0800">
-  <title lang="zh">纪录中国</title>
+  <programme channel="586588" start="20261221151300 +0800" stop="20261221161500 +0800">
+  <title lang="zh">系列国产优秀纪录片</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220001200 +0800" stop="20261220003200 +0800">
-  <title lang="zh">音乐公主爱美莉(8)</title>
+  <programme channel="586588" start="20261221161500 +0800" stop="20261221164700 +0800">
+  <title lang="zh">昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220003200 +0800" stop="20261220005200 +0800">
-  <title lang="zh">音乐公主爱美莉(9)</title>
+  <programme channel="586588" start="20261221164700 +0800" stop="20261221172000 +0800">
+  <title lang="zh">系列口述</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220005200 +0800" stop="20261220011200 +0800">
-  <title lang="zh">音乐公主爱美莉(10)</title>
+  <programme channel="586588" start="20261221172000 +0800" stop="20261221182300 +0800">
+  <title lang="zh">纪实公开课</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220011200 +0800" stop="20261220013200 +0800">
-  <title lang="zh">音乐公主爱美莉(11)</title>
+  <programme channel="586588" start="20261221182300 +0800" stop="20261221185700 +0800">
+  <title lang="zh">系列昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220013200 +0800" stop="20261220015200 +0800">
-  <title lang="zh">音乐公主爱美莉(12)</title>
+  <programme channel="586588" start="20261221185700 +0800" stop="20261221193000 +0800">
+  <title lang="zh">全景</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220015200 +0800" stop="20261220021200 +0800">
-  <title lang="zh">音乐公主爱美莉(13)</title>
+  <programme channel="586588" start="20261221193000 +0800" stop="20261221200000 +0800">
+  <title lang="zh">昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220021200 +0800" stop="20261220023200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(7)</title>
+  <programme channel="586588" start="20261221200000 +0800" stop="20261221210200 +0800">
+  <title lang="zh">全纪实</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220023200 +0800" stop="20261220025200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(8)</title>
+  <programme channel="586588" start="20261221210200 +0800" stop="20261221213400 +0800">
+  <title lang="zh">全景</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220025200 +0800" stop="20261220031200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(9)</title>
+  <programme channel="586588" start="20261221213400 +0800" stop="20261221220500 +0800">
+  <title lang="zh">口述</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220031200 +0800" stop="20261220033200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(10)</title>
+  <programme channel="586588" start="20261221220500 +0800" stop="20261221225600 +0800">
+  <title lang="zh">纪实360</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220033200 +0800" stop="20261220035200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(11)</title>
+  <programme channel="586588" start="20261221225600 +0800" stop="20261221235700 +0800">
+  <title lang="zh">全纪实</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220035200 +0800" stop="20261220041200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(12)</title>
+  <programme channel="586588" start="20261221235700 +0800" stop="20261222000000 +0800">
+  <title lang="zh">昨天的故事</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220041200 +0800" stop="20261220043200 +0800">
-  <title lang="zh">猪猪侠之恐龙日记8(13)</title>
+  <programme channel="539885" start="20261221001400 +0800" stop="20261221003400 +0800">
+  <title lang="zh">音乐公主爱美莉2(2)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220043200 +0800" stop="20261220045200 +0800">
-  <title lang="zh">熊出没之小小世界(19)</title>
+  <programme channel="539885" start="20261221003400 +0800" stop="20261221005400 +0800">
+  <title lang="zh">音乐公主爱美莉2(3)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220045200 +0800" stop="20261220051200 +0800">
-  <title lang="zh">熊出没之小小世界(20)</title>
+  <programme channel="539885" start="20261221005400 +0800" stop="20261221011400 +0800">
+  <title lang="zh">音乐公主爱美莉2(4)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220051200 +0800" stop="20261220053600 +0800">
-  <title lang="zh">熊出没之小小世界(21)</title>
+  <programme channel="539885" start="20261221011400 +0800" stop="20261221013400 +0800">
+  <title lang="zh">音乐公主爱美莉2(5)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220053600 +0800" stop="20261220060000 +0800">
+  <programme channel="539885" start="20261221013400 +0800" stop="20261221015400 +0800">
+  <title lang="zh">音乐公主爱美莉2(6)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221015400 +0800" stop="20261221021400 +0800">
+  <title lang="zh">音乐公主爱美莉2(7)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221021400 +0800" stop="20261221023400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(1)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221023400 +0800" stop="20261221025400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(2)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221025400 +0800" stop="20261221031400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(3)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221031400 +0800" stop="20261221033400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(4)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221033400 +0800" stop="20261221035400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(5)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221035400 +0800" stop="20261221041400 +0800">
+  <title lang="zh">猪猪侠之超星五灵侠7(6)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221041400 +0800" stop="20261221043400 +0800">
   <title lang="zh">熊出没之小小世界(22)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220060000 +0800" stop="20261220062200 +0800">
-  <title lang="zh">汪汪队立大功4(15)</title>
+  <programme channel="539885" start="20261221043400 +0800" stop="20261221045400 +0800">
+  <title lang="zh">熊出没之小小世界(23)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220062200 +0800" stop="20261220064700 +0800">
-  <title lang="zh">汪汪队立大功4(16)</title>
+  <programme channel="539885" start="20261221045400 +0800" stop="20261221051400 +0800">
+  <title lang="zh">熊出没之小小世界(24)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220064700 +0800" stop="20261220071200 +0800">
-  <title lang="zh">汪汪队立大功4(17)</title>
+  <programme channel="539885" start="20261221051400 +0800" stop="20261221053600 +0800">
+  <title lang="zh">熊出没之小小世界(25)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220071200 +0800" stop="20261220073500 +0800">
-  <title lang="zh">汪汪队立大功4(18)</title>
+  <programme channel="539885" start="20261221053600 +0800" stop="20261221060000 +0800">
+  <title lang="zh">熊出没之小小世界(26)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220073500 +0800" stop="20261220075800 +0800">
-  <title lang="zh">汪汪队立大功4(19)</title>
+  <programme channel="539885" start="20261221060000 +0800" stop="20261221062000 +0800">
+  <title lang="zh">霸王龙雷奇2(9)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220075800 +0800" stop="20261220081800 +0800">
-  <title lang="zh">熊出没之神奇宝物2(3)</title>
+  <programme channel="539885" start="20261221062000 +0800" stop="20261221064100 +0800">
+  <title lang="zh">奶龙搞怪大作战2(1)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220081800 +0800" stop="20261220083900 +0800">
-  <title lang="zh">熊出没之神奇宝物2(4)</title>
+  <programme channel="539885" start="20261221064100 +0800" stop="20261221070100 +0800">
+  <title lang="zh">奶龙搞怪大作战2(2)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220083900 +0800" stop="20261220085900 +0800">
-  <title lang="zh">熊出没之神奇宝物2(5)</title>
+  <programme channel="539885" start="20261221070100 +0800" stop="20261221072200 +0800">
+  <title lang="zh">奶龙搞怪大作战2(3)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220085900 +0800" stop="20261220092100 +0800">
-  <title lang="zh">熊出没之神奇宝物2(6)</title>
+  <programme channel="539885" start="20261221072200 +0800" stop="20261221074200 +0800">
+  <title lang="zh">奶龙搞怪大作战2(4)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220092100 +0800" stop="20261220094100 +0800">
-  <title lang="zh">熊出没之神奇宝物2(7)</title>
+  <programme channel="539885" start="20261221074200 +0800" stop="20261221080300 +0800">
+  <title lang="zh">奶龙搞怪大作战2(5)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220094100 +0800" stop="20261220100300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(8)</title>
+  <programme channel="539885" start="20261221080300 +0800" stop="20261221082400 +0800">
+  <title lang="zh">猪猪侠之竞速小英雄11(1)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220100300 +0800" stop="20261220102300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(9)</title>
+  <programme channel="539885" start="20261221082400 +0800" stop="20261221084400 +0800">
+  <title lang="zh">猪猪侠之竞速小英雄11(2)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220102300 +0800" stop="20261220104300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(10)</title>
+  <programme channel="539885" start="20261221084400 +0800" stop="20261221090400 +0800">
+  <title lang="zh">猪猪侠之竞速小英雄11(3)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220104300 +0800" stop="20261220110600 +0800">
-  <title lang="zh">熊出没之神奇宝物2(11)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220110600 +0800" stop="20261220112800 +0800">
-  <title lang="zh">熊出没之神奇宝物2(12)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220112800 +0800" stop="20261220115000 +0800">
-  <title lang="zh">熊出没之神奇宝物2(13)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220115000 +0800" stop="20261220121000 +0800">
-  <title lang="zh">熊出没之神奇宝物2(14)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220121000 +0800" stop="20261220123200 +0800">
-  <title lang="zh">熊出没之神奇宝物2(15)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220123200 +0800" stop="20261220125200 +0800">
-  <title lang="zh">熊出没之神奇宝物2(16)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220125200 +0800" stop="20261220131200 +0800">
+  <programme channel="539885" start="20261221090400 +0800" stop="20261221092400 +0800">
   <title lang="zh">熊出没之神奇宝物2(17)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220131200 +0800" stop="20261220133500 +0800">
-  <title lang="zh">汪汪队立大功9(21)</title>
+  <programme channel="539885" start="20261221092400 +0800" stop="20261221094500 +0800">
+  <title lang="zh">熊出没之神奇宝物2精编版(18)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220133500 +0800" stop="20261220135700 +0800">
-  <title lang="zh">汪汪队立大功9(22)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220135700 +0800" stop="20261220142000 +0800">
-  <title lang="zh">汪汪队立大功9(23)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220142000 +0800" stop="20261220144200 +0800">
-  <title lang="zh">汪汪队立大功9(24)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220144200 +0800" stop="20261220150500 +0800">
-  <title lang="zh">汪汪队立大功9(25)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220150500 +0800" stop="20261220152500 +0800">
-  <title lang="zh">熊出没之神奇宝物(23)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220152500 +0800" stop="20261220154600 +0800">
-  <title lang="zh">熊出没之神奇宝物(24)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220154600 +0800" stop="20261220160600 +0800">
-  <title lang="zh">熊出没之神奇宝物(25)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220160600 +0800" stop="20261220162900 +0800">
-  <title lang="zh">熊出没之神奇宝物(26)</title>
-  <desc />
-  </programme>
-  <programme channel="539885" start="20261220162900 +0800" stop="20261220165100 +0800">
+  <programme channel="539885" start="20261221094500 +0800" stop="20261221100500 +0800">
   <title lang="zh">熊出没之神奇宝物2(19)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220165100 +0800" stop="20261220171300 +0800">
+  <programme channel="539885" start="20261221100500 +0800" stop="20261221102500 +0800">
   <title lang="zh">熊出没之神奇宝物2(20)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220171300 +0800" stop="20261220173300 +0800">
+  <programme channel="539885" start="20261221102500 +0800" stop="20261221104600 +0800">
   <title lang="zh">熊出没之神奇宝物2(21)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220173300 +0800" stop="20261220175600 +0800">
+  <programme channel="539885" start="20261221104600 +0800" stop="20261221110600 +0800">
   <title lang="zh">熊出没之神奇宝物2(22)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220175600 +0800" stop="20261220181800 +0800">
+  <programme channel="539885" start="20261221110600 +0800" stop="20261221112700 +0800">
   <title lang="zh">熊出没之神奇宝物2(23)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220181800 +0800" stop="20261220183800 +0800">
+  <programme channel="539885" start="20261221112700 +0800" stop="20261221114900 +0800">
   <title lang="zh">熊出没之神奇宝物2(24)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220183800 +0800" stop="20261220184800 +0800">
-  <title lang="zh">超级飞侠21(5)</title>
+  <programme channel="539885" start="20261221114900 +0800" stop="20261221121000 +0800">
+  <title lang="zh">熊出没之神奇宝物2(25)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220184800 +0800" stop="20261220190100 +0800">
+  <programme channel="539885" start="20261221121000 +0800" stop="20261221123000 +0800">
+  <title lang="zh">熊出没之神奇宝物2(26)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221123000 +0800" stop="20261221125400 +0800">
+  <title lang="zh">海绵宝宝13(1)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221125400 +0800" stop="20261221131600 +0800">
+  <title lang="zh">海绵宝宝13(2)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221131600 +0800" stop="20261221133800 +0800">
+  <title lang="zh">海绵宝宝13(3)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221133800 +0800" stop="20261221140000 +0800">
+  <title lang="zh">海绵宝宝13(4)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221140000 +0800" stop="20261221142200 +0800">
+  <title lang="zh">海绵宝宝13(5)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221142200 +0800" stop="20261221144500 +0800">
+  <title lang="zh">海绵宝宝13(6)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221144500 +0800" stop="20261221150700 +0800">
+  <title lang="zh">海绵宝宝13(7)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221150700 +0800" stop="20261221152700 +0800">
+  <title lang="zh">奶龙与小七之大战暴暴龙(1)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221152700 +0800" stop="20261221154700 +0800">
+  <title lang="zh">奶龙与小七之大战暴暴龙(2)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221154700 +0800" stop="20261221160800 +0800">
+  <title lang="zh">奶龙与小七之大战暴暴龙(3)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221160800 +0800" stop="20261221162800 +0800">
+  <title lang="zh">奶龙与小七之大战暴暴龙(4)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221162800 +0800" stop="20261221164900 +0800">
+  <title lang="zh">熊出没之神奇宝物2(7)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221164900 +0800" stop="20261221171000 +0800">
+  <title lang="zh">熊出没之神奇宝物2(8)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221171000 +0800" stop="20261221173100 +0800">
+  <title lang="zh">熊出没之神奇宝物2(9)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221173100 +0800" stop="20261221175300 +0800">
+  <title lang="zh">熊出没之神奇宝物2(10)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221175300 +0800" stop="20261221181500 +0800">
+  <title lang="zh">熊出没之神奇宝物2(11)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221181500 +0800" stop="20261221183500 +0800">
+  <title lang="zh">熊出没之神奇宝物2(12)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221183500 +0800" stop="20261221184500 +0800">
   <title lang="zh">超级飞侠21(6)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220190100 +0800" stop="20261220194600 +0800">
-  <title lang="zh">卡酷成长剧场</title>
+  <programme channel="539885" start="20261221184500 +0800" stop="20261221185600 +0800">
+  <title lang="zh">超级飞侠21(7)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220194600 +0800" stop="20261220200900 +0800">
-  <title lang="zh">熊出没之神奇宝物2(1)</title>
+  <programme channel="539885" start="20261221185600 +0800" stop="20261221193800 +0800">
+  <title lang="zh">卡酷成长剧场(上)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220200900 +0800" stop="20261220203100 +0800">
-  <title lang="zh">熊出没之神奇宝物2(2)</title>
+  <programme channel="539885" start="20261221193800 +0800" stop="20261221202100 +0800">
+  <title lang="zh">卡酷成长剧场(下)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220203100 +0800" stop="20261220205100 +0800">
-  <title lang="zh">熊出没之神奇宝物2(3)</title>
+  <programme channel="539885" start="20261221202100 +0800" stop="20261221203100 +0800">
+  <title lang="zh">机神战队(6)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220205100 +0800" stop="20261220211300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(4)</title>
+  <programme channel="539885" start="20261221203100 +0800" stop="20261221204100 +0800">
+  <title lang="zh">熊出没之小小世界(34)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220211300 +0800" stop="20261220213300 +0800">
-  <title lang="zh">熊出没之神奇宝物2(5)</title>
+  <programme channel="539885" start="20261221204100 +0800" stop="20261221210200 +0800">
+  <title lang="zh">熊出没之小小世界(18)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220213300 +0800" stop="20261220215500 +0800">
-  <title lang="zh">熊出没之神奇宝物2(6)</title>
+  <programme channel="539885" start="20261221210200 +0800" stop="20261221212200 +0800">
+  <title lang="zh">熊出没之小小世界(19)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220215500 +0800" stop="20261220215900 +0800">
-  <title lang="zh">天线宝宝出来玩(91)</title>
+  <programme channel="539885" start="20261221212200 +0800" stop="20261221214300 +0800">
+  <title lang="zh">熊出没之小小世界(20)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220215900 +0800" stop="20261220220300 +0800">
-  <title lang="zh">天线宝宝出来玩(92)</title>
+  <programme channel="539885" start="20261221214300 +0800" stop="20261221220300 +0800">
+  <title lang="zh">熊出没之小小世界(21)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220220300 +0800" stop="20261220222700 +0800">
-  <title lang="zh">海尔兄弟20周年纪念版(27)</title>
+  <programme channel="539885" start="20261221220300 +0800" stop="20261221222300 +0800">
+  <title lang="zh">熊出没之小小世界(22)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220222700 +0800" stop="20261220224800 +0800">
-  <title lang="zh">海尔兄弟20周年纪念版(28)</title>
+  <programme channel="539885" start="20261221222300 +0800" stop="20261221222700 +0800">
+  <title lang="zh">天线宝宝出来玩(93)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220224800 +0800" stop="20261220231200 +0800">
-  <title lang="zh">大闹天宫(4)</title>
+  <programme channel="539885" start="20261221222700 +0800" stop="20261221223500 +0800">
+  <title lang="zh">天线宝宝出来玩(94)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220231200 +0800" stop="20261220233200 +0800">
-  <title lang="zh">大闹天宫(5)</title>
+  <programme channel="539885" start="20261221223500 +0800" stop="20261221225600 +0800">
+  <title lang="zh">海尔兄弟20周年纪念版(29)</title>
   <desc />
   </programme>
-  <programme channel="539885" start="20261220233200 +0800" stop="20261221000000 +0800">
-  <title lang="zh">大闹天宫(6)</title>
+  <programme channel="539885" start="20261221225600 +0800" stop="20261221232000 +0800">
+  <title lang="zh">海尔兄弟20周年纪念版(30)</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220005800 +0800" stop="20261220014800 +0800">
+  <programme channel="539885" start="20261221232000 +0800" stop="20261221234000 +0800">
+  <title lang="zh">葫芦兄弟(1)</title>
+  <desc />
+  </programme>
+  <programme channel="539885" start="20261221234000 +0800" stop="20261222000000 +0800">
+  <title lang="zh">葫芦兄弟(2)</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221004800 +0800" stop="20261221013800 +0800">
   <title lang="zh">重播:第三调解室</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220014800 +0800" stop="20261220020500 +0800">
+  <programme channel="586931" start="20261221013800 +0800" stop="20261221020500 +0800">
   <title lang="zh">凌晨剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220020500 +0800" stop="20261220054500 +0800">
+  <programme channel="586931" start="20261221020500 +0800" stop="20261221054500 +0800">
   <title lang="zh">凌晨剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220054500 +0800" stop="20261220060000 +0800">
+  <programme channel="586931" start="20261221054500 +0800" stop="20261221060000 +0800">
   <title lang="zh">播前乐</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220060000 +0800" stop="20261220063000 +0800">
+  <programme channel="586931" start="20261221060000 +0800" stop="20261221063000 +0800">
   <title lang="zh">重播:健康北京</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220063000 +0800" stop="20261220070000 +0800">
+  <programme channel="586931" start="20261221063000 +0800" stop="20261221070000 +0800">
   <title lang="zh">重播:现场说法</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220070000 +0800" stop="20261220073500 +0800">
+  <programme channel="586931" start="20261221070000 +0800" stop="20261221073500 +0800">
   <title lang="zh">法治进行时</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220073500 +0800" stop="20261220083200 +0800">
-  <title lang="zh">重播:记忆</title>
+  <programme channel="586931" start="20261221073500 +0800" stop="20261221080500 +0800">
+  <title lang="zh">电视先锋榜</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220083200 +0800" stop="20261220093900 +0800">
+  <programme channel="586931" start="20261221080500 +0800" stop="20261221083200 +0800">
+  <title lang="zh">晚晴</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221083200 +0800" stop="20261221093700 +0800">
   <title lang="zh">上午剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220093900 +0800" stop="20261220103500 +0800">
+  <programme channel="586931" start="20261221093700 +0800" stop="20261221103500 +0800">
   <title lang="zh">上午剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220103500 +0800" stop="20261220113000 +0800">
+  <programme channel="586931" start="20261221103500 +0800" stop="20261221113000 +0800">
   <title lang="zh">第三调解室</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220113000 +0800" stop="20261220120000 +0800">
+  <programme channel="586931" start="20261221113000 +0800" stop="20261221120000 +0800">
   <title lang="zh">现场说法</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220120000 +0800" stop="20261220130000 +0800">
+  <programme channel="586931" start="20261221120000 +0800" stop="20261221125000 +0800">
   <title lang="zh">法治进行时</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220130000 +0800" stop="20261220135000 +0800">
+  <programme channel="586931" start="20261221125000 +0800" stop="20261221134000 +0800">
   <title lang="zh">第三调解室</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220135000 +0800" stop="20261220145400 +0800">
+  <programme channel="586931" start="20261221134000 +0800" stop="20261221145200 +0800">
   <title lang="zh">法治中国</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220145400 +0800" stop="20261220154400 +0800">
+  <programme channel="586931" start="20261221145200 +0800" stop="20261221155200 +0800">
   <title lang="zh">下午剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220154400 +0800" stop="20261220165000 +0800">
-  <title lang="zh">科学时间(4)</title>
+  <programme channel="586931" start="20261221155200 +0800" stop="20261221165300 +0800">
+  <title lang="zh">下午剧场</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220165000 +0800" stop="20261220173500 +0800">
-  <title lang="zh">非常向上</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220173500 +0800" stop="20261220175500 +0800">
-  <title lang="zh">您吃对了吗</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220175500 +0800" stop="20261220182500 +0800">
-  <title lang="zh">红绿灯</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220182500 +0800" stop="20261220185500 +0800">
-  <title lang="zh">健康北京</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220185500 +0800" stop="20261220190000 +0800">
-  <title lang="zh">法治精编</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220190000 +0800" stop="20261220200000 +0800">
-  <title lang="zh">法治中国</title>
-  <desc />
-  </programme>
-  <programme channel="544384" start="20261220200000 +0800" stop="20261220210000 +0800">
+  <programme channel="586931" start="20261221165300 +0800" stop="20261221175500 +0800">
   <title lang="zh">最北京</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220210000 +0800" stop="20261220215000 +0800">
+  <programme channel="586931" start="20261221175500 +0800" stop="20261221182500 +0800">
+  <title lang="zh">红绿灯</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221182500 +0800" stop="20261221185500 +0800">
+  <title lang="zh">健康北京</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221185500 +0800" stop="20261221190000 +0800">
+  <title lang="zh">法治精编</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221190000 +0800" stop="20261221200000 +0800">
+  <title lang="zh">法治中国</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221200000 +0800" stop="20261221205000 +0800">
+  <title lang="zh">记忆</title>
+  <desc />
+  </programme>
+  <programme channel="586931" start="20261221205000 +0800" stop="20261221214000 +0800">
   <title lang="zh">第三调解室</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220215000 +0800" stop="20261220225200 +0800">
+  <programme channel="586931" start="20261221214000 +0800" stop="20261221224200 +0800">
   <title lang="zh">重播:法治中国</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220225200 +0800" stop="20261220234500 +0800">
-  <title lang="zh">重播:留学生</title>
+  <programme channel="586931" start="20261221224200 +0800" stop="20261221231200 +0800">
+  <title lang="zh">警法目录</title>
   <desc />
   </programme>
-  <programme channel="544384" start="20261220234500 +0800" stop="20261221000000 +0800">
-  <title lang="zh">重播:最北京</title>
+  <programme channel="586931" start="20261221231200 +0800" stop="20261221234500 +0800">
+  <title lang="zh">庭审纪实</title>
   <desc />
   </programme>
-  <programme channel="586931" start="20261220005800 +0800" stop="20261220014800 +0800">
-  <title lang="zh">重播:第三调解室</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220014800 +0800" stop="20261220020500 +0800">
-  <title lang="zh">凌晨剧场</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220020500 +0800" stop="20261220054500 +0800">
-  <title lang="zh">凌晨剧场</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220054500 +0800" stop="20261220060000 +0800">
-  <title lang="zh">播前乐</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220060000 +0800" stop="20261220063000 +0800">
-  <title lang="zh">重播:健康北京</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220063000 +0800" stop="20261220070000 +0800">
-  <title lang="zh">重播:现场说法</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220070000 +0800" stop="20261220073500 +0800">
-  <title lang="zh">法治进行时</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220073500 +0800" stop="20261220083200 +0800">
+  <programme channel="586931" start="20261221234500 +0800" stop="20261222000000 +0800">
   <title lang="zh">重播:记忆</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220083200 +0800" stop="20261220093900 +0800">
-  <title lang="zh">上午剧场</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220093900 +0800" stop="20261220103500 +0800">
-  <title lang="zh">上午剧场</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220103500 +0800" stop="20261220113000 +0800">
-  <title lang="zh">第三调解室</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220113000 +0800" stop="20261220120000 +0800">
-  <title lang="zh">现场说法</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220120000 +0800" stop="20261220130000 +0800">
-  <title lang="zh">法治进行时</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220130000 +0800" stop="20261220135000 +0800">
-  <title lang="zh">第三调解室</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220135000 +0800" stop="20261220145400 +0800">
-  <title lang="zh">法治中国</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220145400 +0800" stop="20261220154400 +0800">
-  <title lang="zh">下午剧场</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220154400 +0800" stop="20261220165000 +0800">
-  <title lang="zh">科学时间(4)</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220165000 +0800" stop="20261220173500 +0800">
-  <title lang="zh">非常向上</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220173500 +0800" stop="20261220175500 +0800">
-  <title lang="zh">您吃对了吗</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220175500 +0800" stop="20261220182500 +0800">
-  <title lang="zh">红绿灯</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220182500 +0800" stop="20261220185500 +0800">
-  <title lang="zh">健康北京</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220185500 +0800" stop="20261220190000 +0800">
-  <title lang="zh">法治精编</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220190000 +0800" stop="20261220200000 +0800">
-  <title lang="zh">法治中国</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220200000 +0800" stop="20261220210000 +0800">
-  <title lang="zh">最北京</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220210000 +0800" stop="20261220215000 +0800">
-  <title lang="zh">第三调解室</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220215000 +0800" stop="20261220225200 +0800">
-  <title lang="zh">重播:法治中国</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220225200 +0800" stop="20261220234500 +0800">
-  <title lang="zh">重播:留学生</title>
-  <desc />
-  </programme>
-  <programme channel="586931" start="20261220234500 +0800" stop="20261221000000 +0800">
-  <title lang="zh">重播:最北京</title>
   <desc />
   </programme>
 </tv>
